@@ -26,8 +26,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    commentForm: ["Comments cannot be blank"], ["You must be friends with someone to comment on their profile"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
 ```
