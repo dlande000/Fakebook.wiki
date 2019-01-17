@@ -21,6 +21,34 @@
         gender: "",
       },
     },
+  posts: {
+      1: {
+        id: 1,
+        body: "What a great website this is!",
+        userIdLikes: [2],
+        authorId: 1,
+        receiverId: 2
+      },
+    },
+  comments: {
+      1: {
+        id: 1,
+        body: "Leaving comments is my favorite part."
+        postId: 1,
+        parentId: null,
+        authorId: 2,
+        userIdLikes: [1]
+      },
+      2: {
+        id: 2,
+        body: "Me too!"
+        postId: 1,
+        parentId: 1,
+        authorId: 1,
+        userIdLikes: []
+      },
+    },
+  }, 
   ui: {
     loading: true/false
   },
