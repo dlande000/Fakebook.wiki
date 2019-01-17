@@ -11,6 +11,8 @@
         email: "eswane@gmail.com",
         birthDate: "December 12, 1991",
         gender: "Male",
+        friendsIds: [2]
+        pendingfriendsIds: []
       },
       2: {
         id: 2,
@@ -19,6 +21,8 @@
         email: "lapunzico@ebaumsworld.com",
         birthDate: "April 20, 1988",
         gender: "",
+        friendsIds: [1]
+        pendingfriendsIds: []
       },
     },
   posts: {
