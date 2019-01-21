@@ -12,7 +12,9 @@
 | `birthdate`       | date      | not null                  |  
 | `gender`          | string    |                           |       
 | `password_digest` | string    | not null                  |
-| `session_token`   | string    | not null, indexed, unique |
+| `session_token`   | string    |                           |
+| `accepted_friends`| array     |                           |
+| `pending_friends` | array     |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -63,3 +65,18 @@
 + `likeable_id` references `posts` and `comments`
 + index on `:user_id`
 + index on `[:likeable_id, :likeable_type]`
+
+## `friendships`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `receiver_id`     | integer   | not null, indexed, foreign key |
+| `friending_id`    | integer   | not null, indexed, foreign key |  
+| `status`          | string    | not null                       |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `receiver_id` references `users`
++ `friending_id` references `users`
++ index on [`:receiver_id`, `:friending_id`]
++ `status` is either "pending," "accepted," or "rejected"
