@@ -78,5 +78,5 @@
 
 + `receiver_id` references `users`
 + `friending_id` references `users`
-+ index on [`:receiver_id`, `:friending_id`]
++ index on '[:receiver_id, :friending_id]`
 + `status` is either "pending," "accepted," or "rejected"
