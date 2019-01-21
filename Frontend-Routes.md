@@ -22,7 +22,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/posts/new`
   + `PostForm`
 + `/posts/:postId`
-  + `PostShow
+  + `PostShow`
     + `CommentItem`
 + `/posts/:postId/edit`
   + `PostForm`
