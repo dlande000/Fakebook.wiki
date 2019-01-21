@@ -48,7 +48,6 @@
 + `post_id` references `posts`
 + `parent_id` references `comments`
 + index on `author_id`
-+ index on `author_id`
   
 ## `likes`
 | column name       | data type | details                        |
