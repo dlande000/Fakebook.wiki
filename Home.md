@@ -5,3 +5,4 @@ Welcome to the Fakebook wiki!
 + [Schema](schema)
 + [Sample state](sample-state)
 + [Backend routes](backend-routes)
++ [Frontend routes](frontend-routes)
