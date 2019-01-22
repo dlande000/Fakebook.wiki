@@ -18,7 +18,6 @@
 | `hometown`        | string    |                           |
 | `current_city`    | string    |                           |
 | `bio`             | string    |                           |
-| `session_token`   | string    |                           |
 | `accepted_friends`| array     |                           |
 | `pending_friends` | array     |                           |
 | `created_at`      | datetime  | not null                  |
