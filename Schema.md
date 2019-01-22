@@ -14,7 +14,6 @@
 | `password_digest` | string    | not null                  |
 | `profile_pic_url` | string    | not null                  |
 | `banner_pic_url`  | string    | not null                  |
-| `password_digest` | string    | not null                  |
 | `session_token`   | string    |                           |
 | `hometown`        | string    |                           |
 | `current_city`    | string    |                           |
