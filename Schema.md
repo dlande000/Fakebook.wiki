@@ -16,6 +16,10 @@
 | `banner_pic_url`  | string    | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    |                           |
+| `hometown`        | string    |                           |
+| `current_city`    | string    |                           |
+| `bio`             | string    |                           |
+| `session_token`   | string    |                           |
 | `accepted_friends`| array     |                           |
 | `pending_friends` | array     |                           |
 | `created_at`      | datetime  | not null                  |
