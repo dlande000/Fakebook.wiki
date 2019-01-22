@@ -8,7 +8,7 @@ Fakebook is a Facebook clone that allows users to add friends, create posts, and
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
 ### 3. Profiles (01/24/2018, 2 days)
-* Logged in users can edit their profile
+* Logged in users can view their own profile
 * Users can view profiles
 ### 4. Friending (01/26/2018, 2 days)
 * Logged in users can add other users as friends
